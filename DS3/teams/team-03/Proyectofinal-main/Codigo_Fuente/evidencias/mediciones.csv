@@ -1,0 +1,14 @@
+grupo,n,metodo,mediana_ns_por_operacion,q1_ns,q3_ns
+busqueda,48,Lineal,93.240,90.050,104.740
+busqueda,48,AVL,96.390,53.480,98.310
+busqueda,48,Hash,92.860,52.830,102.010
+busqueda,1000,Lineal,2043.340,2015.240,2065.120
+busqueda,1000,AVL,191.550,190.620,198.440
+busqueda,1000,Hash,59.400,54.790,73.350
+busqueda,10000,Lineal,33048.950,32294.790,34076.220
+busqueda,10000,AVL,406.040,344.020,415.600
+busqueda,10000,Hash,81.870,64.180,106.170
+grafo,48,Adyacencia-matriz,7.314,7.087,7.410
+grafo,48,Adyacencia-vecinos,25.475,24.926,25.532
+grafo,48,Enumerar-matriz,92.531,80.655,96.464
+grafo,48,Enumerar-vecinos,22.438,21.841,22.575

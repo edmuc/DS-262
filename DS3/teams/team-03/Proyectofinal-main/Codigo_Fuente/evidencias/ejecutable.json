@@ -1,0 +1,11 @@
+{
+  "correcta": true,
+  "pasos": [
+    "Menú y música abiertos",
+    "Motor Java y tablero por color cargados",
+    "Movimiento, notificación, mapa ampliado y ajustes correctos",
+    "Motor cerrado y regreso al menú"
+  ],
+  "errores": [],
+  "segundos": 1.375
+}

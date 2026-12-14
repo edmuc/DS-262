@@ -1,0 +1,29 @@
+OK E01 Pila: LIFO, fondo, vacío y desbordamiento
+OK E02 Cola: FIFO y reutilización
+OK F01 Matriz: 48 ciudades, simetría, diagonal y 93 aristas
+OK F02 Conectividad completa del mapa
+OK F03 Hash: colisiones, actualización y borrado
+OK F04 Nombres: espacios, mayúsculas, nulos y locale
+OK F05 Arreglo ordenado y referencias compartidas con hash
+OK F06 Conservación de reservas por color
+OK F07 Brote conserva color al cruzar regiones
+OK F08 Cadena cíclica: cada ciudad brota una vez
+OK F09 Cura: cinco cartas, rechazo atómico y centro obligatorio
+OK F10 Cura y último tratamiento producen erradicación
+OK F11 Enfermedad erradicada no reinfecta
+OK F12 Reserva agotada: derrota y detención
+OK F13 Cuatro curas y detención exacta en octavo brote
+OK F14 Una carta restante: derrota antes de robar
+OK F15 Tres dificultades: epidemias repartidas por bloques
+OK F16 Epidemia: fondo, pista e intensificación encima
+OK R01 Preparación: 18 cubos y manos iniciales
+OK R02 Tratamiento de color curado retira todos sus cubos
+OK R03 Científica descubre con cuatro cartas
+OK R04 Compartir: misma ciudad y carta correspondiente
+OK R05 Médico y cuarentena impiden infección
+OK R06 Noche tranquila salta exactamente una fase
+OK R07 Pista completa de infección y límite
+OK R08 Partidas independientes mantienen sus referencias
+OK R09 Límite de centros y traslado
+OK R10 Cantidad de jugadores y dificultad inválidas
+RESULTADO 28/28

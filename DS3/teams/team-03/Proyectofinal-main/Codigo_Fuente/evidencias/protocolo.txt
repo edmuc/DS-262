@@ -1,0 +1,4 @@
+OK 4 epidemias: turno 11; Se agotó la reserva de cubos de una enfermedad. (29 preguntas)
+OK 5 epidemias: turno 11; Se alcanzaron ocho brotes. (29 preguntas)
+OK 6 epidemias: turno 12; Se agotó la reserva de cubos de una enfermedad. (32 preguntas)
+RESULTADO protocolo: 3/3 partidas completas

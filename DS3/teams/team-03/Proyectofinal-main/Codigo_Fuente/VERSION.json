@@ -1,0 +1,22 @@
+{
+  "version": "3.0",
+  "fecha_revision": "2026-12-13",
+  "repositorio": "https://github.com/Allobatess/Proyectofinal",
+  "commit_base": "4a9ec0b92f074fa43b2ec19dfe91c88894e8a0c2",
+  "cambios_locales_publicados": false,
+  "zip_entrada_sha256": "61eba82e0f37cf7e54c6c32d71f45aaefe2adb103a3e3d9bdfb7a76ffb150c47",
+  "fuentes_y_recursos_sha256": "82a7bc23f5020b08fd2bcc79842c319049e773a28915abb39e22712b26117ec8",
+  "exe_sha256": "3bfa90f969192c9859201e4b5cd825a1b83c3a778e1267b1aa2194719b7a286f",
+  "motor_jar_sha256": "85dc0dfadd729a494366947c0d94c7dee3b01440ffd0d889f926d9d02c68bf7a",
+  "pruebas": {
+    "java": "28/28",
+    "suites_graficas": 2,
+    "partidas_protocolo": "3/3",
+    "exe_independiente": true
+  },
+  "python": "3.12.14",
+  "tk": "8.6",
+  "pyinstaller": "6.22.3",
+  "javac": "Temurin 25.0.5.1+2 --release 17",
+  "runtime": "Temurin 21.0.13+9"
+}

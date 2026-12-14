@@ -1,0 +1,1 @@
+Preferencias entre aperturas, archivo inválido, guardado al cerrar y animaciones: correctos.

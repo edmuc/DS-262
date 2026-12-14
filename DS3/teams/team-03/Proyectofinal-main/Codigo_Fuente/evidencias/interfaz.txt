@@ -1,0 +1,1 @@
+Motor real, movimiento, error de cura, cola, historial, audio y regreso al menú: correctos.
